@@ -1,0 +1,17 @@
+[
+    {
+        "id": "fb_69a3228a20bc72.54781307",
+        "name": "admin",
+        "email": "colorcare0@gmail.com",
+        "type": "opinion",
+        "message": "test",
+        "pinned": false,
+        "pinned_at": null,
+        "seen": true,
+        "seen_at": "2026-02-28 17:22:20",
+        "user_id": "user_697a4a20f3b292.63759862",
+        "created_at": "2026-02-28 17:14:50",
+        "ip": "::1",
+        "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Safari\/537.36"
+    }
+]

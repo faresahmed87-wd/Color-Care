@@ -1,0 +1,50 @@
+[
+    {
+        "id": "user_695faa90b6dc71.92698329",
+        "name": "Fares Ahmed",
+        "email": "faresdesiel02@gmail.com",
+        "phone": "61511601616",
+        "password": "$2y$10$nIKMlJmfUYEanyHJEgljHuY2fO1zUlGvWhCIS4Es\/KESmGtiACoFq",
+        "created_at": "2026-01-08 13:01:04"
+    },
+    {
+        "id": "user_697a4a20f3b292.63759862",
+        "name": "admin",
+        "email": "colorcare0@gmail.com",
+        "phone": "000000000000",
+        "password": "$2y$10$kBLi2NPKwC0S1tB5R93hi.lmkvoIbiUvtkJsIMihmqCNMkAPzRIYO",
+        "created_at": "2026-01-28 17:40:49"
+    },
+    {
+        "id": "user_697a522b5175a7.97054029",
+        "name": "user",
+        "email": "user@gmail.com",
+        "phone": "6451651",
+        "password": "$2y$10$bx2siGAw4TXgyOhAYrThhOo7Z5LO8FX7P3b00Hx9FIc.0lls9qkNO",
+        "created_at": "2026-01-28 18:15:07"
+    },
+    {
+        "id": "user_69959215e6b0a4.29450531",
+        "name": "Faresahmed",
+        "email": "faresahmedweqena2@gmail.com",
+        "phone": "+20201503131554",
+        "password": "$2y$10$M\/8cw6oiDOKGquUEhERLiuz3B70Qkh3LoQXat.ic.hbI1\/XOgBgWS",
+        "created_at": "2026-02-18 10:19:02"
+    },
+    {
+        "id": "user_6999b425151150.22602643",
+        "name": "Faresahmed",
+        "email": "faresahmedweqe@gmail.com",
+        "phone": "+201503131554",
+        "password": "$2y$10$TDPNqL\/qpKYhFp.qXols3OlmPhXcZo8w26HeWVFJFg4dr\/hCPQSii",
+        "created_at": "2026-02-21 13:33:25"
+    },
+    {
+        "id": "user_69a9204c082eb5.15595852",
+        "name": "Faresahmed",
+        "email": "faresahmedweqen@gmail.com",
+        "phone": "+201503131554",
+        "password": "$2y$10$3YVS.f.Yj1q.cEhWgveeUeYePBhbn3LCXydT4AHD5MkmMq5M1gjXO",
+        "created_at": "2026-03-05 06:18:52"
+    }
+]
